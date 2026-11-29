@@ -303,11 +303,11 @@
       "git_blob": "6b5db66b1dacdbcfc1937b5e16ee3acc9469d6e8",
       "note": "Reused preserved popular screenshot; no new image download.",
       "badge": {
-        "url": "https://img.shields.io/badge/stars-44-df6124?style=flat-square&labelColor=000000",
-        "stars": 44,
+        "url": "https://img.shields.io/badge/stars-45-df6124?style=flat-square&labelColor=000000",
+        "stars": 45,
         "width": 60,
         "height": 20,
-        "sha256": "be5e3925bb2ba0d6745b68bf860b26375fdfe8ca6a5aafbc86d80465528261e0",
+        "sha256": "c9cabb855b58fc8620c67bb4491b07a4288b187401a32ac6747d96b2d22ae1df",
         "api_snapshot": true
       }
     },
@@ -342,5 +342,5 @@
       "fetched_at": "2026-10-26T10:09:27.916076+00:00"
     }
   },
-  "badges_fetched_at": "2026-11-28T12:56:45.480942+00:00"
+  "badges_fetched_at": "2026-11-29T13:20:14.377673+00:00"
 }

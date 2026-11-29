@@ -18,6 +18,14 @@
       "private": false
     },
     {
+      "id": 1474482608,
+      "full_name": "HANCORE-linux/fetch-logos",
+      "url": "https://github.com/HANCORE-linux/fetch-logos",
+      "stars": 19,
+      "fork": false,
+      "private": false
+    },
+    {
       "id": 1283082728,
       "full_name": "HANCORE-linux/GitHub-Traffic-Board",
       "url": "https://github.com/HANCORE-linux/GitHub-Traffic-Board",
@@ -37,7 +45,7 @@
       "id": 1338810088,
       "full_name": "HANCORE-linux/OmaQ",
       "url": "https://github.com/HANCORE-linux/OmaQ",
-      "stars": 60,
+      "stars": 61,
       "fork": false,
       "private": false
     },
@@ -157,7 +165,7 @@
       "id": 1087643929,
       "full_name": "HANCORE-linux/omarchy-lasthorizon-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-lasthorizon-theme",
-      "stars": 44,
+      "stars": 45,
       "fork": false,
       "private": false
     },
@@ -245,7 +253,7 @@
       "id": 1169546307,
       "full_name": "HANCORE-linux/omarchy-solitude-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-solitude-theme",
-      "stars": 88,
+      "stars": 89,
       "fork": false,
       "private": false
     },
@@ -325,7 +333,7 @@
       "id": 1314624489,
       "full_name": "omacom/omarchy-plugin-marketplace",
       "url": "https://github.com/omacom/omarchy-plugin-marketplace",
-      "stars": 407,
+      "stars": 408,
       "fork": false,
       "private": false
     }
@@ -396,16 +404,16 @@
       "private": false
     }
   ],
-  "owned_stars": 2403,
-  "extra_stars": 407,
-  "total_stars": 2810,
-  "fetched_at": "2026-11-28T12:56:45.131027+00:00",
+  "owned_stars": 2425,
+  "extra_stars": 408,
+  "total_stars": 2833,
+  "fetched_at": "2026-11-29T13:20:14.132670+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C810-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C833-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 2810,
-    "sha256": "bde0b9048172816e41b45d0f5c8575db7dc6a3f93b160f904bc2afea5ca7cda6"
+    "stars": 2833,
+    "sha256": "8827b2cfb3903c394fd153837c776a5d85a93909cb92e46c29ae3ef1545eef61"
   }
 }
