@@ -45,7 +45,7 @@
       "id": 1338810088,
       "full_name": "HANCORE-linux/OmaQ",
       "url": "https://github.com/HANCORE-linux/OmaQ",
-      "stars": 61,
+      "stars": 62,
       "fork": false,
       "private": false
     },
@@ -85,7 +85,7 @@
       "id": 1059027884,
       "full_name": "HANCORE-linux/omarchy-blackturq-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-blackturq-theme",
-      "stars": 67,
+      "stars": 68,
       "fork": false,
       "private": false
     },
@@ -133,7 +133,7 @@
       "id": 1123367619,
       "full_name": "HANCORE-linux/omarchy-harbordark-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-harbordark-theme",
-      "stars": 51,
+      "stars": 50,
       "fork": false,
       "private": false
     },
@@ -149,7 +149,7 @@
       "id": 1231346774,
       "full_name": "HANCORE-linux/omarchy-kanso-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-kanso-theme",
-      "stars": 32,
+      "stars": 33,
       "fork": false,
       "private": false
     },
@@ -165,7 +165,7 @@
       "id": 1087643929,
       "full_name": "HANCORE-linux/omarchy-lasthorizon-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-lasthorizon-theme",
-      "stars": 45,
+      "stars": 44,
       "fork": false,
       "private": false
     },
@@ -317,7 +317,7 @@
       "id": 1302068770,
       "full_name": "HANCORE-linux/Shibumi-Shell",
       "url": "https://github.com/HANCORE-linux/Shibumi-Shell",
-      "stars": 262,
+      "stars": 261,
       "fork": false,
       "private": false
     },
@@ -333,7 +333,7 @@
       "id": 1314624489,
       "full_name": "omacom/omarchy-plugin-marketplace",
       "url": "https://github.com/omacom/omarchy-plugin-marketplace",
-      "stars": 409,
+      "stars": 411,
       "fork": false,
       "private": false
     }
@@ -405,15 +405,15 @@
     }
   ],
   "owned_stars": 2433,
-  "extra_stars": 409,
-  "total_stars": 2842,
-  "fetched_at": "2026-11-30T15:21:53.818400+00:00",
+  "extra_stars": 411,
+  "total_stars": 2844,
+  "fetched_at": "2026-12-01T22:34:00.705641+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C842-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C844-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 2842,
-    "sha256": "da2d97fed57b3db3a6de7645561f63de24eaec89c42f9f92229723f9200bab9b"
+    "stars": 2844,
+    "sha256": "45530bf4dc766fa66fb8416fd95fb35b08a1967c94ce1085023c855643a2e352"
   }
 }
