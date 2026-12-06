@@ -69,7 +69,7 @@
       "id": 1056349329,
       "full_name": "HANCORE-linux/omarchy-blackgold-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-blackgold-theme",
-      "stars": 66,
+      "stars": 67,
       "fork": false,
       "private": false
     },
@@ -141,7 +141,7 @@
       "id": 1083071475,
       "full_name": "HANCORE-linux/omarchy-inkypinky-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-inkypinky-theme",
-      "stars": 40,
+      "stars": 41,
       "fork": false,
       "private": false
     },
@@ -173,7 +173,7 @@
       "id": 1091747360,
       "full_name": "HANCORE-linux/omarchy-mechanoonna-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-mechanoonna-theme",
-      "stars": 63,
+      "stars": 64,
       "fork": false,
       "private": false
     },
@@ -253,7 +253,7 @@
       "id": 1169546307,
       "full_name": "HANCORE-linux/omarchy-solitude-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-solitude-theme",
-      "stars": 90,
+      "stars": 89,
       "fork": false,
       "private": false
     },
@@ -301,7 +301,7 @@
       "id": 1258696184,
       "full_name": "HANCORE-linux/quickshell-dots",
       "url": "https://github.com/HANCORE-linux/quickshell-dots",
-      "stars": 230,
+      "stars": 231,
       "fork": false,
       "private": false
     },
@@ -317,7 +317,7 @@
       "id": 1302068770,
       "full_name": "HANCORE-linux/Shibumi-Shell",
       "url": "https://github.com/HANCORE-linux/Shibumi-Shell",
-      "stars": 260,
+      "stars": 261,
       "fork": false,
       "private": false
     },
@@ -325,7 +325,7 @@
       "id": 1051865105,
       "full_name": "HANCORE-linux/waybar-themes",
       "url": "https://github.com/HANCORE-linux/waybar-themes",
-      "stars": 685,
+      "stars": 689,
       "fork": false,
       "private": false
     },
@@ -333,7 +333,7 @@
       "id": 1314624489,
       "full_name": "omacom/omarchy-plugin-marketplace",
       "url": "https://github.com/omacom/omarchy-plugin-marketplace",
-      "stars": 412,
+      "stars": 414,
       "fork": false,
       "private": false
     }
@@ -404,16 +404,16 @@
       "private": false
     }
   ],
-  "owned_stars": 2435,
-  "extra_stars": 412,
-  "total_stars": 2847,
-  "fetched_at": "2026-12-05T13:17:28.383774+00:00",
+  "owned_stars": 2443,
+  "extra_stars": 414,
+  "total_stars": 2857,
+  "fetched_at": "2026-12-06T13:25:09.252251+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C847-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C857-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 2847,
-    "sha256": "f30e34b9ea30cef14797eafc94028cdecce70c66ca041671ae36362e33d66bc1"
+    "stars": 2857,
+    "sha256": "312b635bfcb2ead82bcb290ef2d2624ed9c5ef2422243449efe2b9bc0f141f3b"
   }
 }
