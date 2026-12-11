@@ -133,7 +133,7 @@
       "id": 1123367619,
       "full_name": "HANCORE-linux/omarchy-harbordark-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-harbordark-theme",
-      "stars": 51,
+      "stars": 52,
       "fork": false,
       "private": false
     },
@@ -317,7 +317,7 @@
       "id": 1302068770,
       "full_name": "HANCORE-linux/Shibumi-Shell",
       "url": "https://github.com/HANCORE-linux/Shibumi-Shell",
-      "stars": 261,
+      "stars": 260,
       "fork": false,
       "private": false
     },
@@ -333,7 +333,7 @@
       "id": 1314624489,
       "full_name": "omacom/omarchy-plugin-marketplace",
       "url": "https://github.com/omacom/omarchy-plugin-marketplace",
-      "stars": 421,
+      "stars": 420,
       "fork": false,
       "private": false
     }
@@ -405,15 +405,15 @@
     }
   ],
   "owned_stars": 2459,
-  "extra_stars": 421,
-  "total_stars": 2880,
-  "fetched_at": "2026-12-10T19:37:54.906086+00:00",
+  "extra_stars": 420,
+  "total_stars": 2879,
+  "fetched_at": "2026-12-11T20:47:49.796534+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C880-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C879-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 2880,
-    "sha256": "9d3821daf16beb1bda8ff22f2289a0c3b49c24417d75b3bcb5d4eabc886e92ca"
+    "stars": 2879,
+    "sha256": "48f1c12efbd5efad185f67fc6de6a83b16becc543a4a7755eaef994f3d8e9340"
   }
 }

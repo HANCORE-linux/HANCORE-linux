@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-10",
+  "verified_on": "2026-12-11",
   "source": "https://api.github.com/users/HANCORE-linux/repos?type=owner&sort=full_name&per_page=100&page=1",
   "selection": "Non-fork public omarchy-*-theme repositories, stars strictly greater than 30, descending by stars, repository-name tie break, at most six.",
   "minimum_stars_exclusive": 30,
@@ -21,7 +21,7 @@
     "lasthorizon": 46,
     "velvetnight": 13,
     "whitegold": 17,
-    "harbordark": 51,
+    "harbordark": 52,
     "harbor": 28,
     "solitude": 89,
     "oxocarbon": 29,
