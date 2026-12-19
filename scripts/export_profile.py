@@ -50,7 +50,7 @@ class References(HTMLParser):
 
 def verify(documents):
     acknowledgements_count = len(json.loads((ROOT / 'folio/acknowledgements.json').read_text())['people']) + 2
-    expected_counts = {'README.md': (26, 22), 'THEMES.md': (30, 31),
+    expected_counts = {'README.md': (27, 23), 'THEMES.md': (31, 32),
                        'ACKNOWLEDGEMENTS.md': (acknowledgements_count, acknowledgements_count)}
     references = set()
     for name, source in documents.items():

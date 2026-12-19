@@ -1,0 +1,45 @@
+{
+  "description": "Animated WebP variants of the paired image mounts, composed from unchanged source frames over the still exports.",
+  "quality": 88,
+  "clips": {
+    "rumb": {
+      "origin": "rumb v0.1.10 (e0194b9) demo data, motion_frames 378\u2013510, every second frame (170 \u00d7 50, Labra), rasterised with visualizations/tools/termshot.py and cropped to the mount viewport. Frame 440 is the still mount. The last three frames blend into the first to close the loop.",
+      "frames": 67,
+      "duration_ms": 4422,
+      "inputs": {
+        "folio/sources/motion/rumb.webp": "98344857f9241be0da7164c0e0c4176ceb693eb2606b36e87f373cda62a500ee",
+        "folio/rumb-dark.svg": "71eaf6835fea6d5e9d5d09c1a7f8cd4ed6092415fa70e88fca44c3f968ae0be7",
+        "folio/rumb-light.svg": "f75d0da05e2da9675fb1159c3c6cc1ddf93a9d7e6b21b341b41b09afbbb80d86",
+        "folio/connected-rumb-dark.svg": "b1e8df205ddc4b9b77042a0d99cbc8bc91498fb4b517681893f1a464fc9808d9",
+        "folio/connected-rumb-light.svg": "55274aa9aac33d50cf2dd3b7a7f516561a92c9ffe0423529da44b7446828f171"
+      },
+      "outputs": {
+        "folio/assets/rumb-dark.webp": "30677d7008f0e756f0dcfe57c2792401f730efd2a119d74252ee9bef62850b1a",
+        "folio/assets/rumb-light.webp": "67d0c8aab2f57eaf2ef8077e72bc7dc0c63d71d186b7e634f9900a167c968f74",
+        "folio/assets/connected-rumb-dark.webp": "71d1163a65f140c9351510d15c83e7dd2ff3cf1ff38dd202354cbfbfe1060607",
+        "folio/assets/connected-rumb-light.webp": "1eecd6ec300861618def67f3dcd889e941fce8e8a9f2a5110cd142c6f8c99a3e"
+      }
+    },
+    "fetch-logos": {
+      "origin": "fetch-logos assets/demo.gif at commit 000fbe7 (sha256 b2658df4cc15\u2026), coalesced frames 120, 186, 236 and 318: Hand of Code, Ghost, Noir and Giant. Held unretouched; the short transitions are linear blends of two neighbours.",
+      "frames": 24,
+      "duration_ms": 11800,
+      "inputs": {
+        "folio/sources/fetch-logos.png": "eae828f462e8052437c2a0f249d0ef1992fc9270aa0b37ef5ac2fcb2128e9920",
+        "folio/sources/motion/fetch-logos-ghost.png": "2b42f7c66e8a2d6d69017c7f61d6eb57e225af885de9e2eb5b4961c12af46164",
+        "folio/sources/motion/fetch-logos-noir.png": "79839e0bc1dfa7805e19a4fed156bfcf0643ffe6c713d71332407960017cb0f4",
+        "folio/sources/motion/fetch-logos-giant.png": "5b18bee0b7d832493c2b89c9ca068001468a83282549fcd09edd3a38ad17c017",
+        "folio/fetch-logos-dark.svg": "c95275fe186c720ec7614e3685deb462ef6f601f5add6437bc4ef6e900c1d509",
+        "folio/fetch-logos-light.svg": "3229180e19dd9fad6e1eca68337f56272a59f84e33c3439952995ba4490e37f2",
+        "folio/connected-fetch-logos-dark.svg": "069063f642f11e2ae8c05098d7990d859a4b478f7d0de51ac3d8dacc0650be06",
+        "folio/connected-fetch-logos-light.svg": "9b82fed7bab473e037309985faca56e0ebd7be8fc1ce887e919f384492410f7a"
+      },
+      "outputs": {
+        "folio/assets/fetch-logos-dark.webp": "7f21e9af839c6f82e0c2a23141cd6d20dd672b61fb2b0060e6ab745d8067986f",
+        "folio/assets/fetch-logos-light.webp": "596f16f1178fc3adb6f60cc7a2b64fe14f82b3db5a61980e4528b53e2b6aa182",
+        "folio/assets/connected-fetch-logos-dark.webp": "79f51608beb3ead3aa4903ca8d4a2ed1c993e20908f11646df01a55b15ffcf82",
+        "folio/assets/connected-fetch-logos-light.webp": "25446dc31d3e843ccd0f68aaaa773494e8a2ba76f1872c4a059a5d1af12fe4f1"
+      }
+    }
+  }
+}

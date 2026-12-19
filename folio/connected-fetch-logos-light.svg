@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1872" height="1040" viewBox="0 0 936 520">
+  <title>fetch-logos — independent card with decorative connection route</title>
+  <image x="0" y="20" width="624" height="480" xlink:href="assets/fetch-logos-light.png" />
+  <path d="M0 0V520M624 0V520M624 252H600" fill="none" stroke="#a1a6ab" stroke-width="2.5" />
+  <path d="M0 10V34" fill="none" stroke="#41474d" stroke-width="3.5" />
+  <path d="M600 243V261" fill="none" stroke="#41474d" stroke-width="3" />
+  
+</svg>

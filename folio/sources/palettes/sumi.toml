@@ -1,0 +1,58 @@
+# Sumi · silver mint, steel blue and cream
+mode = "dark"
+
+# Surfaces and selection
+background = "#020202"
+dark_background = "#010101"
+darker_background = "#000000"
+lighter_background = "#101415"
+selection = "#2B3030"
+selection_foreground = "#EEF1F0"
+
+# Text and accents
+foreground = "#D5DAD9"
+dark_foreground = "#B9C2C0"
+light_foreground = "#E2E6E4"
+bright_foreground = "#EEF1F0"
+muted = "#7F908C"
+accent = "#C4D0D3"
+
+# Terminal roles and warm secondary tones
+red = "#FEF9EA"
+green = "#A1CEBC"
+yellow = "#697D94"
+blue = "#9FB4C6"
+magenta = "#B5C8BD"
+cyan = "#89C2BD"
+orange = "#C7BDAD"
+brown = "#989084"
+
+# Bright roles · OKLab lightness +0.065, except cream mixed halfway to white
+bright_red = "#FFFCF5"
+bright_green = "#B6E3D1"
+bright_yellow = "#7C90A8"
+bright_blue = "#B3C9DB"
+bright_magenta = "#CADDD2"
+bright_cyan = "#9DD7D2"
+
+# ANSI 00–15 · keep in sync with the named roles above
+color00 = "#020202"
+color01 = "#FEF9EA"
+color02 = "#A1CEBC"
+color03 = "#697D94"
+color04 = "#9FB4C6"
+color05 = "#B5C8BD"
+color06 = "#89C2BD"
+color07 = "#D5DAD9"
+color08 = "#7F908C"
+color09 = "#FFFCF5"
+color10 = "#B6E3D1"
+color11 = "#7C90A8"
+color12 = "#B3C9DB"
+color13 = "#CADDD2"
+color14 = "#9DD7D2"
+color15 = "#EEF1F0"
+
+# Petrol border with a warm rim
+hyprland_active_border = "rgba(F2E9E599) rgb(425759) rgb(425759) rgb(425759) rgb(425759) rgb(425759) rgb(425759) rgb(425759) rgba(F2E9E599) 90deg"
+hyprland_inactive_border = "rgb(1F2930)"

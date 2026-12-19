@@ -62,11 +62,11 @@
       "width": 2560,
       "height": 1440,
       "badge": {
-        "url": "https://img.shields.io/badge/stars-41-df6124?style=flat-square&labelColor=000000",
-        "stars": 41,
+        "url": "https://img.shields.io/badge/stars-42-df6124?style=flat-square&labelColor=000000",
+        "stars": 42,
         "width": 60,
         "height": 20,
-        "sha256": "2a3c2ab4d337955316bbe3fec1924a871fc22c1ad5ea25acea116a8411e5f410",
+        "sha256": "c1eb9cc43f5f985e0f3794b6dd2c42fac47d17c7bb446509756e7a23791db318",
         "api_snapshot": true
       },
       "sha256": "3b86a3bc49c754a207ee339b50e92f961f2ca2e36f9ff79bdb1a57c9beab2e52"
@@ -340,7 +340,22 @@
       },
       "sha256": "b97452af28414a3cdc7612e8aeda8355eb73a96751f72de46e708413a6d19484",
       "fetched_at": "2026-10-26T10:09:27.916076+00:00"
+    },
+    "sumi": {
+      "url": "https://raw.githubusercontent.com/HANCORE-linux/omarchy-sumi-theme/HEAD/preview.png",
+      "width": 3840,
+      "height": 2160,
+      "badge": {
+        "url": "https://img.shields.io/badge/stars-27-df6124?style=flat-square&labelColor=000000",
+        "stars": 27,
+        "width": 60,
+        "height": 20,
+        "sha256": "742995727e966558202dabe4d2e9c442dd9099fec972b1afbc45fc401b1be98f",
+        "api_snapshot": true
+      },
+      "sha256": "17ff40cd8962299191ed08d8c70d42354720351382c4b6427b4a1bfd9aa69337",
+      "fetched_at": "2026-12-18T18:03:28.557722+00:00"
     }
   },
-  "badges_fetched_at": "2026-12-16T00:19:08.314786+00:00"
+  "badges_fetched_at": "2026-12-18T18:03:49.784753+00:00"
 }

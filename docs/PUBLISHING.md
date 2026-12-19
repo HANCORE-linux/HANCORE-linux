@@ -24,6 +24,18 @@ python scripts/export_profile.py --write
 python scripts/export_profile.py --check
 ```
 
+The rumb and fetch-logos mounts also ship as looping WebP. Rebuild them only
+after their mounts or source frames change; this local step needs Pillow with
+WebP and is not part of the daily refresh:
+
+```bash
+python scripts/build_folio.py
+python scripts/build_folio_motion.py
+```
+
+`check_folio.py` verifies the animations against `folio/motion.json` without
+Pillow and fails when a changed mount has made them stale.
+
 `export_profile.py --write` updates only the three root Markdown files. It
 does not commit, push, change GitHub account settings or refresh source data.
 Commit and push only after explicit approval. Do not edit the generated root
@@ -70,7 +82,7 @@ publish those unchanged snapshots.
 - Total: all public, non-fork repositories owned by `HANCORE-linux`, plus
   `omacom/omarchy-plugin-marketplace`. Deduplicate by repository ID. These are
   project stars, not unique people or exclusively account-owned stars.
-- All 29 theme counts and the top-six selection use the same GitHub API
+- All 30 theme counts and the top-six selection use the same GitHub API
   snapshot. Ties sort by repository name; only themes above 30 stars qualify.
 - Exact counts are rendered with static black/orange Shields badges, retaining
   the existing shadow and chamfer. The build preserves screenshots and palettes.
@@ -156,7 +168,7 @@ node scripts/review_folio.mjs
 
 - `folio/`: editable Markdown, SVG compositions, exported PNGs, bundled fonts,
   original screenshots and provenance manifests.
-- `folio/collection/`: all 29 theme-card exports and their verified sources.
+- `folio/collection/`: all 30 theme-card exports and their verified sources.
 - `data/`: theme catalogue and earlier source metadata.
 - `scripts/`: generators, root exporter and local preview tools.
 - `assets/`: original sources still used by the build, plus earlier studies.

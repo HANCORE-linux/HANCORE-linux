@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-16",
+  "verified_on": "2026-12-18",
   "source": "https://api.github.com/users/HANCORE-linux/repos?type=owner&sort=full_name&per_page=100&page=1",
   "selection": "Non-fork public omarchy-*-theme repositories, stars strictly greater than 30, descending by stars, repository-name tie break, at most six.",
   "minimum_stars_exclusive": 30,
@@ -26,14 +26,15 @@
     "solitude": 89,
     "oxocarbon": 29,
     "turbonite": 28,
-    "greek-noir": 41,
+    "greek-noir": 42,
     "saga": 18,
     "kanso": 35,
     "ryu": 14,
     "dos-moos": 33,
     "banish": 11,
     "labra": 25,
-    "soft-echoes": 9
+    "soft-echoes": 9,
+    "sumi": 27
   },
   "previews": {
     "solitude": {

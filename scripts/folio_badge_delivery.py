@@ -20,7 +20,8 @@ ET.register_namespace('xlink', 'http://www.w3.org/1999/xlink')
 
 
 def render(root, env, output_format='png'):
-    return subprocess.check_output(['rsvg-convert', '-f', output_format],
+    # --unlimited: an inlined 4K preview exceeds libxml's default 10 MB text limit.
+    return subprocess.check_output(['rsvg-convert', '--unlimited', '-f', output_format],
                                    input=ET.tostring(root), env=env)
 
 

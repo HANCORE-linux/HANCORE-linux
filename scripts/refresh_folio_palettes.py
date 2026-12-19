@@ -7,7 +7,7 @@ import json
 import re
 import tomllib
 from urllib.request import Request, urlopen
-from build_folio import FOLIO, ROOT
+from build_folio import FOLIO, ROOT, ansi_colors
 
 
 def fetch(theme):
@@ -17,7 +17,7 @@ def fetch(theme):
         data = response.read(100_001)
     assert len(data) < 100_000, f'Oversized color config: {slug}'
     config = tomllib.loads(data.decode())
-    colors = [config[f'color{i}'] for i in range(8)]
+    colors = ansi_colors(config)
     assert all(isinstance(c,str) and re.fullmatch(r'#[0-9a-fA-F]{6}', c) for c in colors), slug
     return slug, data, {'url':url, 'colors':colors, 'sha256':hashlib.sha256(data).hexdigest()}
 

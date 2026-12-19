@@ -38,9 +38,9 @@ WORKS = [
     {'slug': 'banish', 'name': 'Banish', 'size': [2560, 1440], 'crop': [710, 70, 1180, 1180],
      'origin': '/home/hancore/Projects/custom-themes/banish/preview.png',
      'url': 'https://github.com/HANCORE-linux/omarchy-banish-theme'},
-    {'slug': 'marketplace', 'name': 'Omarchy-Plugin-Marketplace', 'size': [1153, 699], 'crop': [0, 0, 699, 699],
-     'origin': 'Official public repository preview; square detail of the real interface.',
-     'url': 'https://raw.githubusercontent.com/omacom/omarchy-plugin-marketplace/main/preview.png'},
+    {'slug': 'marketplace', 'name': 'Omarchy-Plugin-Marketplace', 'size': [1425, 525], 'crop': [280, 0, 865, 525],
+     'origin': 'Official public repository preview.png at commit ddcce6a (2026-12-16, sha256 029b3c31211e…); full height, centred on the hero.',
+     'url': 'https://raw.githubusercontent.com/omacom/omarchy-plugin-marketplace/ddcce6abb1937176d3ce86aca1643c3a0b3594b0/preview.png'},
     {'slug': 'waybar', 'name': 'Waybar', 'size': [2560, 1440], 'crop': [0, 0, 780, 102], 'layout':'bars',
      'origin': 'Three unchanged published V2.9c/d/e bar crops, using existing verified profile sources.',
      'url': 'https://github.com/HANCORE-linux/waybar-themes'},
@@ -49,25 +49,33 @@ WORKS = [
      'origin': 'Preserved real Rise V1 carousel capture; timestamp unavailable. Not a new V2 screenshot.',
      'url': 'https://github.com/HANCORE-linux/quickshell-dots'},
     {'slug': 'rumb', 'name': 'rumb', 'size': [1700, 1050], 'crop': [560, 330, 580, 352],
-     'origin': 'rumb v0.1.6 demo data, motion_frames frame 440 (170 × 50, Labra): the eye at rest. Same renderer and scan phase as docs/overview.png, 1.3 s before its frame 480; unretouched.',
+     'origin': 'rumb v0.1.10 (e0194b9) demo data, motion_frames frame 440 (170 × 50, Labra): the eye at rest; unretouched. The same frame is part of the mount animation.',
      'url': 'https://github.com/HANCORE-linux/rumb'},
+    {'slug': 'fetch-logos', 'name': 'fetch-logos', 'size': [752, 368], 'crop': [24, 0, 590, 358],
+     'origin': 'fetch-logos assets/demo.gif at commit 000fbe7 (sha256 b2658df4cc15…), coalesced frame 120: the Hand of Code logo beside the system summary; unretouched.',
+     'url': 'https://raw.githubusercontent.com/HANCORE-linux/fetch-logos/000fbe7286b12d79fec691c9b5489cec63ad5b19/assets/demo.gif'},
 ]
 FEATURED = [
     ('shibumi', 'https://github.com/HANCORE-linux/Shibumi-Shell', 'Shibumi-Shell — real bar configuration detail'),
     ('omaq', 'https://github.com/HANCORE-linux/OmaQ', 'OmaQ — chat for Omarchy, public documentation demo'),
     ('marketplace', 'https://github.com/omacom/omarchy-plugin-marketplace', 'Omarchy Plugin Marketplace — official public interface preview detail'),
 ]
-# rumb sits on the centre route between the Waybar and QS-Dots cards.
-SECOND = ('rumb', 'https://github.com/HANCORE-linux/rumb', 'rumb — software health dashboard, demo frame with the eye at rest')
+# Two image mounts share the row below; the three rails pass beside them.
+PAIR = [
+    ('rumb', 'https://github.com/HANCORE-linux/rumb', 'rumb — software health dashboard, its scanning eye from the demo scene'),
+    ('fetch-logos', 'https://github.com/HANCORE-linux/fetch-logos', 'fetch-logos — fastfetch logos, the demo cycling through four of them'),
+]
 # Original screenshot viewports; no retouching or reconstructed interface content.
+# All five fill the same 560 × 340 landscape window, so no mount shows empty bands.
 PROJECT_CROPS = {
-    'shibumi': [205, 165, 595, 480],
-    'omaq': [0, 0, 420, 520],
-    'marketplace': [12, 0, 750, 690],
+    'shibumi': [205, 165, 595, 361],
+    'omaq': [0, 12, 420, 255],
+    'marketplace': [280, 0, 865, 525],
     'rumb': [560, 330, 580, 352],
+    'fetch-logos': [24, 0, 590, 358],
 }
 # Landscape image windows; the mount keeps its width, cut corner and caption.
-PROJECT_WINDOWS = {'rumb': 340}
+PROJECT_WINDOWS = {slug: 340 for slug in PROJECT_CROPS}
 
 
 def checksum(path):
@@ -88,6 +96,11 @@ def inputs():
             *[ROOT / f'assets/sources/waybar-v29{version}.png' for version in ['c','d','e']],
             *sorted((FOLIO / 'sources').glob('*.png')),
             *sorted((FOLIO / 'type').rglob('*.ttf')), *sorted((FOLIO / 'type').rglob('OFL.txt'))]
+
+
+def ansi_colors(config):
+    """ANSI 0–7 as configured; themes write the keys as color0 or zero-padded color00."""
+    return [config[f'color{i}'] if f'color{i}' in config else config[f'color{i:02d}'] for i in range(8)]
 
 
 def theme_url(slug):
@@ -152,9 +165,8 @@ def readme_content(markdown):
     info = lambda card: connected_picture(connections[f'info-{card["slug"]}'], card['url'],
         f'{card["title"]} — {card["caption"]}' + (' Omarchy.' if card.get('brand') else ''))
     project_rows = [''.join(connected_picture(connections[slug], url, alt) for slug, url, alt in FEATURED)]
-    bar, shell = (card for card in details if card['group'] == 'projects')
-    slug, url, alt = SECOND
-    project_rows.append(info(bar) + connected_picture(connections[slug], url, alt) + info(shell))
+    project_rows.append(''.join(connected_picture(connections[slug], url, alt) for slug, url, alt in PAIR))
+    project_rows.append(''.join(info(card) for card in details if card['group'] == 'projects'))
     project_rows.append(''.join(info(card) for card in details if card['group'] == 'highlights'))
     projects = '<p align="center">' + '<br />'.join(project_rows) + '</p>'
     table = '<!-- Highlight cards are the final row of the connected project group above. -->'
@@ -204,15 +216,6 @@ def project_tile(work, ink):
     <image xlink:href="sources/{work['slug']}.png" width="{sw}" height="{sh}" />
   </svg>
   <text x="312" y="{window + 76}" text-anchor="middle" fill="{ink}" font-family="IBM Plex Sans" font-size="34" font-weight="500">{escape(work['name'])}</text>
-</svg>'''
-
-
-def stacked_tile(slug, mode):
-    """The unchanged project mount centred on a transparent double-width README line."""
-    height = PROJECT_WINDOWS[slug] + 140
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2496" height="{height * 2}" viewBox="0 0 1248 {height}">
-  <title>{escape(slug)} — project mount alone on its README line</title>
-  <image x="312" y="0" width="624" height="{height}" xlink:href="assets/{slug}-{mode}.png" />
 </svg>'''
 
 
@@ -323,7 +326,7 @@ def main():
         source = FOLIO / 'sources/palettes' / f'{slug}.toml'
         assert checksum(source) == record['sha256'], f'Changed palette source: {slug}'
         config = tomllib.loads(source.read_text())
-        assert record['colors'] == [config[f'color{i}'] for i in range(8)]
+        assert record['colors'] == ansi_colors(config)
         assert all(re.fullmatch(r'#[0-9a-fA-F]{6}', c) for c in record['colors'])
         rects = ''.join(f'<rect x="{i*8}" y="0" width="8" height="12" fill="{color}" />' for i,color in enumerate(record['colors']))
         svg = FOLIO / f'palette-{slug}.svg'
@@ -364,7 +367,6 @@ def main():
         for mode, ink in INK.items():
             compositions = [('signature', signature(ink)), ('mark-logo', logo_svg(ink, mark=True)), ('mark-core', signet_svg(mark=True)),
                             ('bio-wide', bio_svg(mode)), ('bio-narrow', bio_svg(mode, wide=False)), *[(w['slug'], tile(w, ink)) for w in works],
-                            (f'stacked-{SECOND[0]}', stacked_tile(SECOND[0], mode)),
                             *[(f'thanks-{person["slug"]}', acknowledgement_svg(person, mode)) for person in acknowledged_people()],
                             (ORIGIN_SLUG, origin_svg(mode)),
                             *[(f'label-{slug}', label_svg(lines, ink, slug)) for slug, lines in labels(len(themes)).items()],
@@ -390,7 +392,7 @@ def main():
                        for spec in connections if spec['kind'].startswith('theme-') for mode in INK)
         for name in previous.keys() - current:
             path = ROOT / name
-            assert re.fullmatch(r'folio/(assets/)?(?:popular|badge|connected-theme|info|connected-info)-[a-z0-9-]+-(?:dark|light)\.(?:svg|png)', name), name
+            assert re.fullmatch(r'folio/(assets/)?(?:popular|badge|connected-theme|info|connected-info|stacked)-[a-z0-9-]+-(?:dark|light)\.(?:svg|png)', name), name
             assert path.resolve().is_relative_to(FOLIO.resolve()) and not path.is_symlink()
             if path.exists():
                 assert checksum(path) == previous[name], f'Preserve edited export: {name}'

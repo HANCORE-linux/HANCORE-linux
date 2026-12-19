@@ -199,5 +199,11 @@
     "name": "Soft Echoes",
     "slug": "soft-echoes",
     "description": "Slate night, dusty rose and pastel light"
+  },
+  {
+    "id": 30,
+    "name": "Sumi",
+    "slug": "sumi",
+    "description": "Ink black, silver and steel blue"
   }
 ]

@@ -1,5 +1,7 @@
 # Unified theme-card series
 
+December 2026: Sumi is the 30th theme and now alone carries the orange `NEW` badge; counts of 29 and the Soft Echoes badge in the notes below describe the earlier state.
+
 The user prefers the first three project frames over the earlier folder-register theme frames. All 29 themes now share that neutral, single-chamfer frame and its shadow. The profile still shows only six cards, while `folio/THEMES.md` contains all 29 on a separate GitHub Markdown page. “Two large rows” is implemented as two large cards beside each other, followed by the next pair. On phones the native images wrap to one column. No website-only layout is inserted into the Markdown.
 
 ## Repeated geometry

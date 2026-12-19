@@ -409,6 +409,21 @@
       ],
       "sha256": "8583c86fa10f3346bfad118b0789e1ba0cd920afe6ddf5a78e04fe3db2bdfb19",
       "fetched_at": "2026-10-26T10:09:27.916076+00:00"
+    },
+    "sumi": {
+      "url": "https://raw.githubusercontent.com/HANCORE-linux/omarchy-sumi-theme/HEAD/colors.toml",
+      "colors": [
+        "#020202",
+        "#FEF9EA",
+        "#A1CEBC",
+        "#697D94",
+        "#9FB4C6",
+        "#B5C8BD",
+        "#89C2BD",
+        "#D5DAD9"
+      ],
+      "sha256": "f33ec413dc0dfc249e2b4f5d612d4690abc457e2225b9de5b9b3793c632d7e4e",
+      "fetched_at": "2026-12-18T18:03:28.557722+00:00"
     }
   }
 }

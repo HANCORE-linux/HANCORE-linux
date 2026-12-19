@@ -1,7 +1,7 @@
 """GitHub-native theme mounts matching the three featured project cards."""
 from xml.sax.saxutils import escape
 
-THEME_LABELS = {'soft-echoes': 'NEW'}
+THEME_LABELS = {'sumi': 'NEW'}
 
 
 def luminance(color):

@@ -2,6 +2,17 @@
 
 This is the editable source of the GitHub profile, not a website. After the final neutral-project-title review, the user explicitly approved commit and push on 2026-09-15. `scripts/export_profile.py --write` promotes the three approved pages to the root, rebasing image paths without changing the design. Earlier iteration notes below describe the local-only state at that time. Previous root documents are preserved in the local pre-publication backup. Only the loopback preview on port 8767 is needed.
 
+## December 2026 update
+
+Approved for commit and push on 2026-12-19. Where the notes below disagree, this section describes the current state.
+
+- Sumi is the 30th theme and carries the `NEW` mark and the “Newest theme.” card; the archive card reads “All 30 themes”.
+- The bio is two lines: “UI/UX designer and open-source developer.” / “Mechanical engineer by trade, building shells, plugins and themes for Omarchy.”
+- All five image mounts share one footprint, 248 × 191 with a 560 × 340 window that every viewport fills edge to edge: Shibumi-Shell, OmaQ · Chat and Omarchy-Plugin-Marketplace in the first row, rumb and fetch-logos as a pair below. The marketplace mount uses the repository's current `preview.png` (commit ddcce6a, 2026-12-16), full height, centred on the hero.
+- The second and third rows are pairs: rumb beside fetch-logos, then Waybar themes beside QS-Dots / Rise. Each pair slice is a card and a half wide (372 px), so the two cards meet on the centre rail and all three column rails run past them to Sumi / Last Horizon / Solitude, which stay together in one row. A short stub ties each card to its outer rail; only the centre rail carries a bright segment. The medium-width stacked rumb line is gone: below 1280 px the plain cards wrap as before.
+- rumb and fetch-logos also ship as looping WebP with alpha (GIF cannot keep the soft shadow): rumb's eye scanning for 4.4 s from `motion_frames` 378–510 of v0.1.10, and fetch-logos holding four logos from its public demo in turn. `<picture>` offers them only under `prefers-reduced-motion: no-preference`; the stills remain the fallback. `scripts/build_folio_motion.py` builds them locally and records sources and hashes in `motion.json`. The rumb still is frame 440 of the same render.
+- 17 independently linked connection slices replace the earlier 16.
+
 ## Current composition
 
 The three featured project frames now define the entire series: one neutral mount, one cut lower-right corner, a fine edge and a separate floating shadow. The earlier [Solitude folder-register study](studies/register/DIRECTION.md) remains available as a historical comparison only. A [separate collection](collection/DIRECTION.md) documents the current theme archive and the unselected earlier HANCORE lettering study.
