@@ -261,7 +261,7 @@
       "id": 1499761856,
       "full_name": "HANCORE-linux/omarchy-sumi-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-sumi-theme",
-      "stars": 30,
+      "stars": 34,
       "fork": false,
       "private": false
     },
@@ -309,7 +309,7 @@
       "id": 1258696184,
       "full_name": "HANCORE-linux/quickshell-dots",
       "url": "https://github.com/HANCORE-linux/quickshell-dots",
-      "stars": 233,
+      "stars": 234,
       "fork": false,
       "private": false
     },
@@ -341,7 +341,7 @@
       "id": 1314624489,
       "full_name": "omacom/omarchy-plugin-marketplace",
       "url": "https://github.com/omacom/omarchy-plugin-marketplace",
-      "stars": 425,
+      "stars": 426,
       "fork": false,
       "private": false
     }
@@ -412,16 +412,16 @@
       "private": false
     }
   ],
-  "owned_stars": 2516,
-  "extra_stars": 425,
-  "total_stars": 2941,
-  "fetched_at": "2026-12-19T09:59:52.265301+00:00",
+  "owned_stars": 2521,
+  "extra_stars": 426,
+  "total_stars": 2947,
+  "fetched_at": "2026-12-20T10:05:27.462389+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C941-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C947-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 2941,
-    "sha256": "eb09eceab8f4fd9ec8f8bdd03dc252aa92d3bf285fd13dc045cea27a4aa7ffa2"
+    "stars": 2947,
+    "sha256": "437fbb9c2f27fff951a9b4d0bd886c8b1e678e59977b13dc25cc011b2d46870e"
   }
 }
