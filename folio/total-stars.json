@@ -61,7 +61,7 @@
       "id": 1079497170,
       "full_name": "HANCORE-linux/omarchy-batou-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-batou-theme",
-      "stars": 48,
+      "stars": 49,
       "fork": false,
       "private": false
     },
@@ -333,7 +333,7 @@
       "id": 1051865105,
       "full_name": "HANCORE-linux/waybar-themes",
       "url": "https://github.com/HANCORE-linux/waybar-themes",
-      "stars": 696,
+      "stars": 700,
       "fork": false,
       "private": false
     },
@@ -412,16 +412,16 @@
       "private": false
     }
   ],
-  "owned_stars": 2521,
+  "owned_stars": 2526,
   "extra_stars": 426,
-  "total_stars": 2947,
-  "fetched_at": "2026-12-20T10:05:27.462389+00:00",
+  "total_stars": 2952,
+  "fetched_at": "2026-12-21T11:45:13.794321+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C947-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-2%2C952-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 2947,
-    "sha256": "437fbb9c2f27fff951a9b4d0bd886c8b1e678e59977b13dc25cc011b2d46870e"
+    "stars": 2952,
+    "sha256": "b00adeacf8fe7a45cfc5d783ddfe7a99482475e69979fc87e7a52f26eb44edb2"
   }
 }
