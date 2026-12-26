@@ -157,7 +157,7 @@
       "id": 1403775372,
       "full_name": "HANCORE-linux/omarchy-labra-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-labra-theme",
-      "stars": 26,
+      "stars": 27,
       "fork": false,
       "private": false
     },
@@ -173,7 +173,7 @@
       "id": 1091747360,
       "full_name": "HANCORE-linux/omarchy-mechanoonna-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-mechanoonna-theme",
-      "stars": 65,
+      "stars": 66,
       "fork": false,
       "private": false
     },
@@ -261,7 +261,7 @@
       "id": 1169546307,
       "full_name": "HANCORE-linux/omarchy-solitude-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-solitude-theme",
-      "stars": 90,
+      "stars": 91,
       "fork": false,
       "private": false
     },
@@ -269,7 +269,7 @@
       "id": 1499761856,
       "full_name": "HANCORE-linux/omarchy-sumi-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-sumi-theme",
-      "stars": 39,
+      "stars": 40,
       "fork": false,
       "private": false
     },
@@ -341,7 +341,7 @@
       "id": 1051865105,
       "full_name": "HANCORE-linux/waybar-themes",
       "url": "https://github.com/HANCORE-linux/waybar-themes",
-      "stars": 703,
+      "stars": 704,
       "fork": false,
       "private": false
     },
@@ -349,7 +349,7 @@
       "id": 1314624489,
       "full_name": "omacom/omarchy-plugin-marketplace",
       "url": "https://github.com/omacom/omarchy-plugin-marketplace",
-      "stars": 430,
+      "stars": 431,
       "fork": false,
       "private": false
     }
@@ -420,16 +420,16 @@
       "private": false
     }
   ],
-  "owned_stars": 2601,
-  "extra_stars": 430,
-  "total_stars": 3031,
-  "fetched_at": "2026-12-25T11:29:21.902559+00:00",
+  "owned_stars": 2606,
+  "extra_stars": 431,
+  "total_stars": 3037,
+  "fetched_at": "2026-12-26T10:56:57.530359+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-3%2C031-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-3%2C037-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 3031,
-    "sha256": "3ddeb929584b1f79a8d1b28f42a1ad8e17285585ab48d95bfb945f62b3dd5a60"
+    "stars": 3037,
+    "sha256": "d255fae7e29cf29b8231e458b55e33879ec2ffa09d6df43b8b81344eda478250"
   }
 }

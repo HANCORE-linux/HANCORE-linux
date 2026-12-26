@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-25",
+  "verified_on": "2026-12-26",
   "source": "https://api.github.com/users/HANCORE-linux/repos?type=owner&sort=full_name&per_page=100&page=1",
   "selection": "Non-fork public omarchy-*-theme repositories, stars strictly greater than 30, descending by stars, repository-name tie break, at most six.",
   "minimum_stars_exclusive": 30,
@@ -15,7 +15,7 @@
     "thegreek": 30,
     "batou": 49,
     "sapphire": 25,
-    "mechanoonna": 65,
+    "mechanoonna": 66,
     "blackmoney": 15,
     "shadesofjade": 34,
     "lasthorizon": 49,
@@ -23,7 +23,7 @@
     "whitegold": 17,
     "harbordark": 56,
     "harbor": 28,
-    "solitude": 90,
+    "solitude": 91,
     "oxocarbon": 29,
     "turbonite": 30,
     "greek-noir": 43,
@@ -32,9 +32,9 @@
     "ryu": 15,
     "dos-moos": 33,
     "banish": 11,
-    "labra": 26,
+    "labra": 27,
     "soft-echoes": 9,
-    "sumi": 39
+    "sumi": 40
   },
   "previews": {
     "solitude": {
