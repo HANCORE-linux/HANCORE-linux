@@ -45,7 +45,7 @@
       "id": 1338810088,
       "full_name": "HANCORE-linux/OmaQ",
       "url": "https://github.com/HANCORE-linux/OmaQ",
-      "stars": 61,
+      "stars": 60,
       "fork": false,
       "private": false
     },
@@ -69,7 +69,7 @@
       "id": 1056349329,
       "full_name": "HANCORE-linux/omarchy-blackgold-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-blackgold-theme",
-      "stars": 68,
+      "stars": 69,
       "fork": false,
       "private": false
     },
@@ -133,7 +133,7 @@
       "id": 1123367619,
       "full_name": "HANCORE-linux/omarchy-harbordark-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-harbordark-theme",
-      "stars": 56,
+      "stars": 57,
       "fork": false,
       "private": false
     },
@@ -141,7 +141,7 @@
       "id": 1083071475,
       "full_name": "HANCORE-linux/omarchy-inkypinky-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-inkypinky-theme",
-      "stars": 43,
+      "stars": 42,
       "fork": false,
       "private": false
     },
@@ -165,7 +165,7 @@
       "id": 1087643929,
       "full_name": "HANCORE-linux/omarchy-lasthorizon-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-lasthorizon-theme",
-      "stars": 49,
+      "stars": 48,
       "fork": false,
       "private": false
     },
@@ -250,6 +250,14 @@
       "private": false
     },
     {
+      "id": 1518019202,
+      "full_name": "HANCORE-linux/omarchy-snow-plow-test-game",
+      "url": "https://github.com/HANCORE-linux/omarchy-snow-plow-test-game",
+      "stars": 0,
+      "fork": false,
+      "private": false
+    },
+    {
       "id": 1424698433,
       "full_name": "HANCORE-linux/omarchy-soft-echoes-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-soft-echoes-theme",
@@ -285,7 +293,7 @@
       "id": 1189693514,
       "full_name": "HANCORE-linux/omarchy-turbonite-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-turbonite-theme",
-      "stars": 30,
+      "stars": 31,
       "fork": false,
       "private": false
     },
@@ -317,7 +325,7 @@
       "id": 1258696184,
       "full_name": "HANCORE-linux/quickshell-dots",
       "url": "https://github.com/HANCORE-linux/quickshell-dots",
-      "stars": 237,
+      "stars": 238,
       "fork": false,
       "private": false
     },
@@ -341,7 +349,7 @@
       "id": 1051865105,
       "full_name": "HANCORE-linux/waybar-themes",
       "url": "https://github.com/HANCORE-linux/waybar-themes",
-      "stars": 703,
+      "stars": 705,
       "fork": false,
       "private": false
     },
@@ -349,7 +357,7 @@
       "id": 1314624489,
       "full_name": "omacom/omarchy-plugin-marketplace",
       "url": "https://github.com/omacom/omarchy-plugin-marketplace",
-      "stars": 435,
+      "stars": 437,
       "fork": false,
       "private": false
     }
@@ -420,16 +428,16 @@
       "private": false
     }
   ],
-  "owned_stars": 2629,
-  "extra_stars": 435,
-  "total_stars": 3064,
-  "fetched_at": "2026-12-29T12:27:14.661653+00:00",
+  "owned_stars": 2632,
+  "extra_stars": 437,
+  "total_stars": 3069,
+  "fetched_at": "2026-12-30T11:50:16.745287+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-3%2C064-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-3%2C069-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 3064,
-    "sha256": "a62432a3b3302e09a0115f69bc62ef3ebc05765626a2ba66932048512b7deca6"
+    "stars": 3069,
+    "sha256": "4f01b8644a6220c9b86d559300fe4d9f71571dc8f82e8a02baa17aa6f154986a"
   }
 }

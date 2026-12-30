@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T12:27:14.885856+00:00",
+  "fetched_at": "2026-12-30T11:50:17.119200+00:00",
   "note": "Exact public GitHub API counts, static Shields styling; refreshed daily by profile-stars.",
   "badges": {
     "solitude": {
@@ -19,11 +19,11 @@
       "api_snapshot": true
     },
     "blackgold": {
-      "url": "https://img.shields.io/badge/stars-68-df6124?style=flat-square&labelColor=000000",
-      "stars": 68,
+      "url": "https://img.shields.io/badge/stars-69-df6124?style=flat-square&labelColor=000000",
+      "stars": 69,
       "width": 60,
       "height": 20,
-      "sha256": "f3ddcb5417f71b42576b0312317a6a9173a9720604982ecb669e65c3aff16459",
+      "sha256": "8bbcb9bf5e83cc5ba14fa95467b431441711a3410dca2235e499d16cc198ccc5",
       "api_snapshot": true
     },
     "mechanoonna": {
@@ -35,11 +35,11 @@
       "api_snapshot": true
     },
     "harbordark": {
-      "url": "https://img.shields.io/badge/stars-56-df6124?style=flat-square&labelColor=000000",
-      "stars": 56,
+      "url": "https://img.shields.io/badge/stars-57-df6124?style=flat-square&labelColor=000000",
+      "stars": 57,
       "width": 60,
       "height": 20,
-      "sha256": "546d0e2cd9920be64bced68bb4a987172f14504c2165b35be6607e65c09ec4b1",
+      "sha256": "96d402ae8f8f2328adb7a211c8227f56046a0615b52f116b96afee4712502798",
       "api_snapshot": true
     },
     "batou": {
