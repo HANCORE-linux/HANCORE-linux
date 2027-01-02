@@ -85,7 +85,7 @@
       "id": 1059027884,
       "full_name": "HANCORE-linux/omarchy-blackturq-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-blackturq-theme",
-      "stars": 71,
+      "stars": 72,
       "fork": false,
       "private": false
     },
@@ -261,7 +261,7 @@
       "id": 1169546307,
       "full_name": "HANCORE-linux/omarchy-solitude-theme",
       "url": "https://github.com/HANCORE-linux/omarchy-solitude-theme",
-      "stars": 92,
+      "stars": 93,
       "fork": false,
       "private": false
     },
@@ -420,16 +420,16 @@
       "private": false
     }
   ],
-  "owned_stars": 2635,
+  "owned_stars": 2637,
   "extra_stars": 438,
-  "total_stars": 3073,
-  "fetched_at": "2027-01-01T12:45:02.292332+00:00",
+  "total_stars": 3075,
+  "fetched_at": "2027-01-02T11:25:37.058085+00:00",
   "note": "Dated public project-star sum, not unique supporters.",
   "badge": {
-    "url": "https://img.shields.io/badge/total%20project%20stars-3%2C073-df6124?style=flat-square&labelColor=000000",
+    "url": "https://img.shields.io/badge/total%20project%20stars-3%2C075-df6124?style=flat-square&labelColor=000000",
     "width": 150,
     "height": 20,
-    "stars": 3073,
-    "sha256": "100e383496dab37515179f1ae6bfc59e681f0d42cd6213bc2e07c3ffcfe8f033"
+    "stars": 3075,
+    "sha256": "76743233336fa32329bae9f8cd3c4e97d589bb12d6f56f009ae64abe7e9ff761"
   }
 }
